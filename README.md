@@ -1,4 +1,4 @@
-# 🚀 Smart Resume Screener
+# Smart Resume Screener
 
 An intelligent, AI-powered resume screening application that automates candidate evaluation using Google's Gemini LLM. Upload multiple resumes, provide a job description, and get instant match scores with detailed justifications.
 
